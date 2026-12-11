@@ -1,6 +1,5 @@
 const path = require('node:path');
 const fs = require('node:fs');
-const cheerio = require('cheerio');
 const axios = require('axios');
 const { JSDOM } = require('jsdom');
 const { XMLParser } = require('fast-xml-parser');
